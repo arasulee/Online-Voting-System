@@ -1,0 +1,101 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body and Background */
+body {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container */
+.candidate {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 10px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Card Design */
+.details {
+    display: flex; /* Display as flex to allow image and details side-by-side */
+    align-items: center;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 10px;
+}
+
+.details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Candidate Profile Image */
+.details img {
+    width: 100px; /* Adjust the size of the profile image */
+    height: 100px;
+    border-radius: 50%; /* Make the image circular */
+    object-fit: cover; /* Ensures the image fits nicely */
+    margin-right: 20px; /* Space between image and candidate info */
+}
+
+/* Candidate Information */
+.details-content {
+    text-align: left;
+    flex: 1; /* Take up remaining space */
+}
+
+/* Candidate Name */
+.details h2 {
+    margin-bottom: 10px;
+}
+
+.details h2 a {
+    font-size: 1.5em;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.details h2 a:hover {
+    color: #6e8efb;
+}
+
+/* Candidate Information List */
+.details ul {
+    list-style: none;
+    margin-top: 10px;
+    font-size: 1em;
+    color: #666;
+}
+
+.details ul li {
+    margin: 8px 100px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

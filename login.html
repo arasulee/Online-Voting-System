@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting Application Login</title>
+    <link rel="stylesheet" href="login.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <form id="loginForm" action="login.php" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="phone">Phone:</label><br>
+            <input 
+              type="text" 
+              id="phone" 
+              name="phone" 
+              minlength="10" 
+              maxlength="10" 
+              pattern="\d{10}" 
+              required 
+              title="Please enter a 10-digit phone number"><br><br>
+            
+
+            <label for="number">Aadhar Number:</label>
+            <input 
+              type="text" 
+              id="aadhar_number" 
+              name="aadhar_number" 
+              minlength="12" 
+              maxlength="12" 
+              pattern="\d{12}" 
+              required 
+              title="Please enter a 12-digit aadhaar number"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="sex">Gender:</label>
+            <select id="sex" name="sex" required>
+                <option value="" disabled selected>Select your gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+
+            <button type="button" id="sendOtpButton">Send OTP</button>
+
+            <label for="otp">Enter OTP:</label>
+            <input type="text" id="otp" name="otp" required>
+
+            <button type="submit" name="submit" onclick="validateAge()">Submit</button>
+
+        </form>
+        <div id="message"></div>
+
+        <h3>new user, <a href="register.html">register</a></h3>
+    </div>
+</body>
+</html>

@@ -1,0 +1,262 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Global Styles */
+p {
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+h1, h2 {
+    margin: 0 10px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: orange;
+    padding: 10px 20px;
+    color: black;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.logo h1 {
+    font-size: 24px;
+    line-height: 1.2;
+    color: #333;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+nav ul {
+
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff;
+}
+
+.home{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+
+/* Body and Container */
+body {
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Section */
+#home {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('headoffice.jpg') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+#home h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+#home p {
+    font-size: 1.1em;
+    max-width: 800px;
+    margin: 20px auto;
+    opacity: 0.9;
+}
+
+#home a {
+    color: #ffdf00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#home a:hover {
+    color: #ff9900;
+}
+
+/* Rules Section */
+.rules {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: slideIn 1.2s ease-in-out;
+}
+
+.rules h2, .rules h3 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.rules hr {
+    border: 1px solid #ddd;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.rules p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+/* Support Section */
+#support {
+    background: #e9ecef;
+    padding: 10px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+#support header h1 {
+    color: #0066cc;
+}
+
+#support h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.contact-details p {
+    margin: 10px 0;
+}
+
+.contact-details a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    color: #ff3300;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+footer h3, footer a {
+    color: #ffdf00;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ff9900;
+}
+
+footer p {
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Button Styling */
+button {
+    background: #0066cc;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #004080;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .attraction-card {
+        width: 100%;
+    }
+
+    nav ul {
+        display: none; /* Hide navbar links on small screens */
+    }
+}

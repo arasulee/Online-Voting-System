@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote for Chief Minister</title>
+    <link rel="stylesheet" href="voting.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vote for Chief Minister of Tamil Nadu</h1>
+
+    <!-- Video stream for photo capture -->
+    <video id="video" width="320" height="240" autoplay></video>
+    <button id="capture">Capture Photo</button>
+    <canvas id="canvas" width="320" height="240" style="display:none;"></canvas>
+
+        <div id="timer"></div>
+        <form id="voting-form">
+            <div class="candidate-list">
+                <label class="candidate-info">
+                    <input type="radio" name="candidate" value="candidate1">
+                    <img src="images/dmk_flag.jpeg" alt="DMK Flag" class="party-flag">
+                    <img src="images/dmk_candidate.jpg" alt="M.K.STALIN" class="candidate-photo">
+                    <div class="candidate-details">
+                        <h2>M.K.STALIN</h2>
+                        <p>DMK</p>
+                    </div>
+                </label>
+
+                <label class="candidate-info">
+                    <input type="radio" name="candidate" value="candidate2">
+                    <img src="images/tvk_flag.png" alt="TVK Flag" class="party-flag">
+                    <img src="images/tvk_candidate.jpg" alt="JOSEPH VIJAY" class="candidate-photo">
+                    <div class="candidate-details">
+                        <h2>JOSEPH VIJAY</h2>
+                        <p>TVK</p>
+                    </div>
+                </label>
+
+                <label class="candidate-info">
+                    <input type="radio" name="candidate" value="candidate3">
+                    <img src="images/aiadmk_flag.png" alt="AIADMK Flag" class="party-flag">
+                    <img src="images/aiadmk_candidate.jpg" alt="EDAPPADI.K.PALANISAMI" class="candidate-photo">
+                    <div class="candidate-details">
+                        <h2>EDAPPADI.K.PALANISAMI</h2>
+                        <p>AIADMK</p>
+                    </div>
+                </label>
+
+                <label class="candidate-info">
+                    <input type="radio" name="candidate" value="candidate4">
+                    <img src="images/ntk_flag.png" alt="NTK Flag" class="party-flag">
+                    <img src="images/ntk_candidate.jpg" alt="SEEMAN" class="candidate-photo">
+                    <div class="candidate-details">
+                        <h2>SEEMAN</h2>
+                        <p>NTK</p>
+                    </div>
+                </label>
+
+                <label class="candidate-info">
+                    <input type="radio" name="candidate" value="candidate5">
+                    <img src="images/bjp_flag.png" alt="BJP Flag" class="party-flag">
+                    <img src="images/bjp_candidate.jpg" alt="K.ANNAMALAI" class="candidate-photo">
+                    <div class="candidate-details">
+                        <h2>K.ANNAMALAI</h2>
+                        <p>BJP</p>
+                    </div>
+                </label>
+            </div>
+
+            <button type="submit" id="vote-button">Vote</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="voting.js"></script>
+</body>
+</html>
