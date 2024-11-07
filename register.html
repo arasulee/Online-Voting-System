@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="register.css">
+    <link rel="stylesheet" href="/css/register.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registration Form</title>
@@ -81,7 +81,7 @@
             const data = Object.fromEntries(formData.entries());
 
             try {
-                const response = await fetch("register.php", {
+                const response = await fetch("/php/register.php", {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json",

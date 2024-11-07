@@ -35,7 +35,7 @@ document.getElementById('sendOtpButton').addEventListener('click', function() {
     const phone = document.getElementById('phone').value;
 
     if (email && phone) {
-        fetch('send_otp.php', {
+        fetch('/php/send_otp.php', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/x-www-form-urlencoded',
@@ -63,7 +63,7 @@ document.getElementById('loginForm').addEventListener('submit', function(e) {
     const password = document.getElementById('password').value;
     const dob = document.getElementById('dob').value;
 
-    fetch('login.php', {
+    fetch('/php/login.php', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/x-www-form-urlencoded',

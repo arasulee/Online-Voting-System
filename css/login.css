@@ -2,35 +2,34 @@
 body {
     margin: 0;
     padding: 0;
-    background-image: url('indian_flag.png'); /* Replace with your image path */
+    background-image: url('/images/indian_flag.png'); /* Replace with your image path */
     background-size: cover;
     background-position: center;
     font-family: Arial, sans-serif;
     color: #fff; /* Adjust text color for visibility */
 }
 
-/* Center the form container and make it semi-transparent */
-form {
+/* Center the login container and make it transparent */
+.container {
     width: 400px;
     margin: 100px auto;
     padding: 20px;
-    background-color: transparent;
+    background-color: transparent; /* Semi-transparent background */
     border-radius: 8px;
     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
     text-align: center;
 }
 
-/* Header styling */
-h2 {
-    color: #ffd700; /* Gold color for header */
-    text-align: center;
+/* Styling the header */
+h1 {
+    color: #ffd700; /* Gold color for the header */
     margin-bottom: 20px;
     font-size: 28px;
 }
 
 /* Styling the form labels */
 label {
-    color: black; 
+    color: black;
     font-weight: bold;
     display: block;
     margin: 10px 0 5px;
@@ -40,18 +39,17 @@ label {
 input[type="text"],
 input[type="email"],
 input[type="password"],
-input[type="date"] {
+select {
     width: calc(100% - 20px);
     padding: 10px;
     margin-bottom: 10px;
     border: 1px solid black;
     border-radius: 4px;
-    background-color: rgba(255, 255, 255, 0.8);
-    color: #333;
+    background-color: rgba(255, 255, 255, 0.7);
 }
 
-/* Submit button styling */
-input[type="submit"] {
+/* OTP button style */
+#sendOtpButton, button[type="submit"] {
     background-color: #4CAF50; /* Green color for buttons */
     color: white;
     padding: 10px;
@@ -63,7 +61,7 @@ input[type="submit"] {
     margin-top: 10px;
 }
 
-input[type="submit"]:hover {
+button:hover {
     background-color: #45a049;
 }
 
@@ -72,12 +70,4 @@ input[type="submit"]:hover {
     color: #f9f9f9;
     margin-top: 15px;
     font-size: 14px;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    form {
-        width: 90%;
-        padding: 20px;
-    }
 }

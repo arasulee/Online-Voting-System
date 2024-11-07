@@ -12,7 +12,7 @@ if (!isLoggedIn) {
 // Voting form submission logic
 document.getElementById('voting-form').addEventListener('submit', function(e) {
     e.preventDefault();
-    const selectedCandidate = document.querySelector('input[name="candidate"]:checked');
+    const selectedCandidate = document.querySelector('input[name="candidateName"]:checked');
     
     if (selectedCandidate) {
         document.getElementById('result').innerText = `You voted for ${selectedCandidate.nextElementSibling.alt}`;
@@ -25,7 +25,7 @@ document.getElementById('voting-form').addEventListener('submit', function(e) {
 document.getElementById('voting-form').addEventListener('submit', function (e) {
     e.preventDefault();
 
-    const selectedCandidate = document.querySelector('input[name="candidate"]:checked');
+    const selectedCandidate = document.querySelector('input[name="candidateName"]:checked');
     
     if (!selectedCandidate) {
         alert("Please select a candidate before voting.");
@@ -86,7 +86,7 @@ const video = document.getElementById('video');
             const user_id = localStorage.getItem('id');
 
             // Send captured photo to server for validation
-            fetch('http://localhost:3000/save_photo.php', {
+            fetch('http://localhost:3000/php/save_photo.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ user_id: user_id, photo: dataURL })
@@ -106,16 +106,16 @@ const video = document.getElementById('video');
         // Submit the vote
         votingForm.addEventListener('submit', async function (e) {
             e.preventDefault();
-            const selectedCandidate = document.querySelector('input[name="candidate"]:checked').value;
+            const selectedCandidate = document.querySelector('input[name="candidateName"]:checked').value;
 
-            fetch('http://localhost:3000/voting.php', {
+            fetch('http://localhost:3000/php/voting.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ user_id: 'unique_user_id', candidate: selectedCandidate })
             })
             .then(response => response.json())
             .then(data => alert(data.message))
-            .catch(error => alert('Error voting.'));
+            .catch(error => alert('Error voting.' + error));
         });
 
 // Screen and Webcam Recording
@@ -183,7 +183,7 @@ document.getElementById('voting-form').addEventListener('submit', async function
         const candidateName = selectedCandidate.nextElementSibling.alt;
 
         try {
-            const response = await fetch('http://localhost:3000/voting.php', {
+            const response = await fetch('http://localhost:3000/php/voting.php', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
@@ -207,7 +207,7 @@ document.getElementById('voting-form').addEventListener('submit', async function
 
 // document.getElementById('view-results').addEventListener('click', async function () {
 //     try {
-//         const response = await fetch('http://localhost:3000/voting.php');
+//         const response = await fetch('http://localhost:3000/php/voting.php');
 //         const results = await response.json();
 
 //         const resultsContainer = document.getElementById('results-container');

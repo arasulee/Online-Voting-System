@@ -1,5 +1,5 @@
 document.getElementById('logoutButton').addEventListener('click', function() {
-    fetch('logout.php', {
+    fetch('/php/logout.php', {
         method: 'POST',
     })
     .then(response => response.json())
@@ -8,6 +8,7 @@ document.getElementById('logoutButton').addEventListener('click', function() {
             // Clear local storage and redirect to login page
             localStorage.removeItem('isLoggedIn');
             localStorage.removeItem('currentUser');
+            localStorage.removeItem('id');
             alert(data.message);
             window.location.href = 'login.html';
         } else {
