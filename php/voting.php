@@ -12,7 +12,7 @@ header('Content-Type: application/json');
 $host = "localhost";
 $dbname = "votingsys";
 $username = "root";  // Use your MySQL username
-$password = "789456123";      // Use your MySQL password
+$password = "Arasu@28";      // Use your MySQL password
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $username, $password);
